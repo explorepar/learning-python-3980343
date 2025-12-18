@@ -27,7 +27,7 @@ for d in days:
     #     continue
     print(d)
 
-# using the enumerate() function to get an index and an item
+# using the enumerate() function to get an index and an item 
 days = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
 for i, d in enumerate(days):
     print(i, d)
