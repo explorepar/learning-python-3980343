@@ -14,10 +14,6 @@ while answer != "yes":
   print(answer)
   answer = input("Should I stop?")
 
-# define a for loop
-for x in range(5):
-    print(x)
-
 # use a for loop over a collection
 days = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
 for d in days:
